@@ -1,0 +1,14 @@
+Country,Region,Avg_Spend_USD,Total_Spend_Billions,Participation_Rate,Top_Category,Primary_Channel,Image URL
+USA,North America,190,25.8,53%,Jewelry,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3pidXlpejE1Y3Bvcmp4b3I2NHdkYTc3OGw5bWludmgxcXljMnhscCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GQzZtgZCvIY4BXVla1/giphy.webp
+UK,Europe,115,2.1,36%,Experiences,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jyYLZNC0smvFiNZur9/giphy.webp
+France,Europe,155,1.8,34%,Dining Out,In-Store,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jyYLZNC0smvFiNZur9/giphy.webp
+Germany,Europe,85,0.95,31%,Flowers,In-Store,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jyYLZNC0smvFiNZur9/giphy.webp
+Spain,Europe,120,1.1,38%,Experiences,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jyYLZNC0smvFiNZur9/giphy.webp
+Italy,Europe,135,1.4,40%,Jewelry,In-Store,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jyYLZNC0smvFiNZur9/giphy.webp
+Japan,Asia,65,2.5,45%,Chocolates,Department Store,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7k3ThwwMXnHCE/giphy.webp
+South Korea,Asia,85,1.1,42%,Candy,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7k3ThwwMXnHCE/giphy.webp
+China,Asia,45,3.5,30%,Apparel,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7k3ThwwMXnHCE/giphy.webp
+India,Asia,22,0.85,25%,Apparel,Online,https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7k3ThwwMXnHCE/giphy.webp
+Brazil,South America,55,1.1,35%,Dining Out,In-Store,https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dEYC73sXpbsEBWom9j/giphy.webp
+Australia,Oceania,110,0.6,56%,Dining Out,Online,https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dEYC73sXpbsEBWom9j/giphy.webp
+Canada,North America,105,1.2,50%,Flowers,Online,https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWJnZGZ6YjJ3Zmk2YXpyejl5NG42dmo5dmJubWs2YjZ3Zzlzb3JpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dEYC73sXpbsEBWom9j/giphy.webp
